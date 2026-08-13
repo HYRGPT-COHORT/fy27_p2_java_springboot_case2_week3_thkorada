@@ -1,0 +1,5 @@
+{"properties": [{
+  "name": "management.endpoint.gateway.enabled",
+  "type": "java.lang.Boolean",
+  "description": "A description for 'management.endpoint.gateway.enabled'"
+}]}
